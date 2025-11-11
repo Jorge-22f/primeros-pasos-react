@@ -1,27 +1,48 @@
-import type { CSSProperties } from "react";
+import { useState} from "react";
 
-const myStyle: CSSProperties = {
-    display: 'flex',
-    alignItems: 'center',
-    gap: 10,
-    marginTop: 5,
+import './ItemCounter.css'
+
+/*
+  const myStyle: CSSProperties = {
+  display: "flex",
+  alignItems: "center",
+  gap: 10,
+  marginTop: 5,
 };
+*/
 
-interface Props{
-    productName: string;
-    cantidad: number
+interface Props {
+  productName: string;
+  cantidad?: number;
 }
 
-export const ItemCounter = ({productName, cantidad}: Props) => {
+export const ItemCounter = ({ productName, cantidad = 1}: Props) => {
+  //hook
+  const [count, setCount] = useState(cantidad);
+
+  const handleAdd = () => {
+    setCount(count + 1)
+  };
+
+  const handlesubtract = () => {
+    if (count === 1) return;
+
+    setCount(count - 1)
+  };
 
   return (
-    <section style={myStyle}>
-        <span style={{
-            width: 150,
-        }}>{productName}</span>
-        <button>+1</button>
-        <span>{cantidad}</span>
-        <button>-1</button>
+    <section className="item-row">
+      <span
+        className="item-text"
+        style={{          
+          color: count === 1 ? 'red' : 'black',
+        }}        
+      >
+        {productName}
+      </span>
+      <button onClick={handleAdd}>+1</button>
+      <span>{count}</span>
+      <button onClick={handlesubtract}>-1</button>
     </section>
-  )
-}
+  );
+};

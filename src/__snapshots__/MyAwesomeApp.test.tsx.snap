@@ -1,0 +1,26 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MyAwesomeApp > should match snapshot 1`] = `
+<div>
+  <h1>
+    Jorge
+  </h1>
+  <h3>
+    Fonseca
+  </h3>
+  <p>
+    Halo, Skyrim, Pokemon
+  </p>
+  <p>
+    4
+  </p>
+  <h2>
+    Activo
+  </h2>
+  <p
+    style="background-color: green; border-radius: 7px; padding: 5px;"
+  >
+    {"zipCode":"5111111","country":"Colombia"}
+  </p>
+</div>
+`;

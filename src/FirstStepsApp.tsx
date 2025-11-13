@@ -9,7 +9,7 @@ const ItemsInCart: ItemIncart[] = [
   {productName: 'Nintendo switch', quantity: 1 },
   {productName: 'Pro Controller', quantity: 2 },
   {productName: 'Mario Party', quantity: 1 },
-  {productName: 'joycon', quantity: 1 },
+  {productName: 'joycon', quantity: 2 },
 ]
 
 export function FirstStepsApp() {

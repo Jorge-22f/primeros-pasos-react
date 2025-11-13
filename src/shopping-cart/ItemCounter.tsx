@@ -41,7 +41,7 @@ export const ItemCounter = ({ productName, cantidad = 1}: Props) => {
         {productName}
       </span>
       <button onClick={handleAdd}>+1</button>
-      <span>{count}</span>
+      <span data-testid="spanCount">{count}</span>
       <button onClick={handlesubtract}>-1</button>
     </section>
   );
